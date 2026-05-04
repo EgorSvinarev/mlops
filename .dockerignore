@@ -1,0 +1,11 @@
+.git
+__pycache__
+*.py[cod]
+*.egg-info
+.venv
+venv
+env
+notebooks
+src/sources/data
+*.csv
+.env
